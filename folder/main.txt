@@ -1,1 +1,1 @@
-{"name":"ae80ed91-a619-4e9b-ae35-c2b04cf8e4c5","description":"This is the shit","homepage":null,"private":false,"is_template":false}
+{"name":"ae80ed91-a619-4e9b-ae35-c2b04cf8e4c5","description":"Second description","homepage":null,"private":false,"is_template":false}
